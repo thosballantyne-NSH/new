@@ -3,6 +3,7 @@ Allow: /
 
 # Don't index utility / internal pages
 Disallow: /lp/
+Disallow: /onboard/
 Disallow: /family-signup-thank-you
 Disallow: /family-signup-thank-you/
 

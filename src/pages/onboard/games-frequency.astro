@@ -1,0 +1,17 @@
+---
+import OnboardLayout from '../../layouts/OnboardLayout.astro';
+const evaMessage = `Great question. We recommend 10–15 minutes daily, ideally at the same time each day. Start with just one game and add more as it becomes a natural part of your routine.`;
+---
+<OnboardLayout evaMessage={evaMessage}>
+
+  <div style="background:#E4EFF6; border-radius:0.875rem; padding:0.875rem 1rem; margin-bottom:1rem;">
+    <p style="font-size:0.875rem; color:#082438; line-height:1.65; margin:0;">Most families see the biggest impact when the games are used consistently rather than intensively. Shorter daily sessions outperform long irregular ones.</p>
+  </div>
+
+  <a href="https://app.neurosagehub.com/login" style="display:flex; align-items:center; justify-content:center; gap:0.5rem; padding:0.9rem 1.5rem; background:#D8896A; color:white; border-radius:0.875rem; text-decoration:none; font-size:1rem; font-weight:700; margin-bottom:0.625rem;" onmouseover="this.style.background='#c07455'" onmouseout="this.style.background='#D8896A'">
+    Go to the Games Now →
+  </a>
+
+  <p style="text-align:center; margin:0.375rem 0 0;"><a href="/resources/routines" style="font-size:0.875rem; color:#2E6E8E; font-weight:600; text-decoration:none;">How to build routines that stick</a></p>
+
+</OnboardLayout>

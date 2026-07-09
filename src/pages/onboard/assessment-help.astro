@@ -1,0 +1,17 @@
+---
+import OnboardLayout from '../../layouts/OnboardLayout.astro';
+const evaMessage = `No problem at all — it's easy to miss. Your assessment is waiting inside the Hub. It only takes a few minutes and helps us show you the most relevant content for your child. Click below to go straight to it.`;
+---
+<OnboardLayout evaMessage={evaMessage}>
+
+  <div style="background:#E4EFF6; border-radius:0.875rem; padding:0.875rem 1rem; margin-bottom:1rem;">
+    <p style="font-size:0.875rem; color:#082438; line-height:1.65; margin:0;">The assessment asks a few short questions about your child's age, current challenges, and what you're hoping to work on. There's no right or wrong answer.</p>
+  </div>
+
+  <a href="https://app.neurosagehub.com/login" style="display:flex; align-items:center; justify-content:center; gap:0.5rem; padding:0.9rem 1.5rem; background:#D8896A; color:white; border-radius:0.875rem; text-decoration:none; font-size:1rem; font-weight:700; margin-bottom:0.625rem;" onmouseover="this.style.background='#c07455'" onmouseout="this.style.background='#D8896A'">
+    Take Me to My Assessment →
+  </a>
+
+  <p style="text-align:center; margin:0.375rem 0 0;"><a href="/resources" style="font-size:0.875rem; color:#2E6E8E; font-weight:600; text-decoration:none;">Explore resources first</a></p>
+
+</OnboardLayout>

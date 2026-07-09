@@ -1,0 +1,17 @@
+---
+import OnboardLayout from '../../layouts/OnboardLayout.astro';
+const evaMessage = `Let's fix that right now. Start with the sensory regulation game — it's the simplest to introduce and most families notice a difference within the first few sessions. It takes about 10 minutes.`;
+---
+<OnboardLayout evaMessage={evaMessage}>
+
+  <div style="background:#E4EFF6; border-radius:0.875rem; padding:0.875rem 1rem; margin-bottom:1rem;">
+    <p style="font-size:0.875rem; color:#082438; line-height:1.65; margin:0;">You don't need any special setup. Just open the Hub on a tablet or computer with your child and follow the on-screen prompts. The game guides you both.</p>
+  </div>
+
+  <a href="https://app.neurosagehub.com/login" style="display:flex; align-items:center; justify-content:center; gap:0.5rem; padding:0.9rem 1.5rem; background:#D8896A; color:white; border-radius:0.875rem; text-decoration:none; font-size:1rem; font-weight:700; margin-bottom:0.625rem;" onmouseover="this.style.background='#c07455'" onmouseout="this.style.background='#D8896A'">
+    Take Me to the Games →
+  </a>
+
+  <p style="text-align:center; margin:0.375rem 0 0;"><a href="/games" style="font-size:0.875rem; color:#2E6E8E; font-weight:600; text-decoration:none;">Learn more about how the games work</a></p>
+
+</OnboardLayout>

@@ -1,0 +1,17 @@
+---
+import OnboardLayout from '../../layouts/OnboardLayout.astro';
+const evaMessage = `You're doing everything right. Consistency is the key — even on the hard days. We'll check in with you again soon to see how it's going and whether it might be time to add a second focus area.`;
+---
+<OnboardLayout evaMessage={evaMessage}>
+
+  <div style="background:#E4EFF6; border-radius:0.875rem; padding:0.875rem 1rem; margin-bottom:1rem;">
+    <p style="font-size:0.875rem; color:#082438; line-height:1.65; margin:0;">Most families stick with one pathway for 4–6 weeks before adding another. Give your child's nervous system time to respond before layering in more.</p>
+  </div>
+
+  <a href="https://app.neurosagehub.com/login" style="display:flex; align-items:center; justify-content:center; gap:0.5rem; padding:0.9rem 1.5rem; background:#D8896A; color:white; border-radius:0.875rem; text-decoration:none; font-size:1rem; font-weight:700; margin-bottom:0.625rem;" onmouseover="this.style.background='#c07455'" onmouseout="this.style.background='#D8896A'">
+    Continue My Pathway →
+  </a>
+
+  <p style="text-align:center; margin:0.375rem 0 0;"><a href="/resources" style="font-size:0.875rem; color:#2E6E8E; font-weight:600; text-decoration:none;">Browse more resources</a></p>
+
+</OnboardLayout>

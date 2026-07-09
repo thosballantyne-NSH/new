@@ -1,0 +1,17 @@
+---
+import OnboardLayout from '../../layouts/OnboardLayout.astro';
+const evaMessage = `Completely understandable — life with a child who needs extra support leaves little room for stopping. You can pick up right where you left off. There's no time limit and no pressure.`;
+---
+<OnboardLayout evaMessage={evaMessage}>
+
+  <div style="background:#E4EFF6; border-radius:0.875rem; padding:0.875rem 1rem; margin-bottom:1rem;">
+    <p style="font-size:0.875rem; color:#082438; line-height:1.65; margin:0;">Even a partially completed assessment gives us useful signal. You can come back and add more as things become clearer.</p>
+  </div>
+
+  <a href="https://app.neurosagehub.com/login" style="display:flex; align-items:center; justify-content:center; gap:0.5rem; padding:0.9rem 1.5rem; background:#D8896A; color:white; border-radius:0.875rem; text-decoration:none; font-size:1rem; font-weight:700; margin-bottom:0.625rem;" onmouseover="this.style.background='#c07455'" onmouseout="this.style.background='#D8896A'">
+    Continue My Assessment →
+  </a>
+
+  <p style="text-align:center; margin:0.375rem 0 0;"><a href="/resources" style="font-size:0.875rem; color:#2E6E8E; font-weight:600; text-decoration:none;">Browse the Resource Center while you're here</a></p>
+
+</OnboardLayout>

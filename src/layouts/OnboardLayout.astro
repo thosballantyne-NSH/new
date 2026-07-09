@@ -1,0 +1,61 @@
+---
+export interface Props {
+  title?: string;
+  evaMessage: string;
+}
+const { title = 'Next Steps | Neurosage Hub', evaMessage } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body style="margin:0; background:#082438; min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:2rem 1rem; font-family:'DM Sans',sans-serif;">
+
+  <div style="width:100%; max-width:480px;">
+
+    <!-- Logo -->
+    <div style="text-align:center; margin-bottom:1.5rem;">
+      <a href="/" style="display:inline-block;">
+        <img src="/logo-white.png" alt="Neurosage Hub" style="height:36px; width:auto;" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <span style="display:none; font-size:1.125rem; font-weight:800; color:white; letter-spacing:-0.02em;">Neurosage Hub</span>
+      </a>
+    </div>
+
+    <!-- Card -->
+    <div style="background:white; border-radius:1.5rem; overflow:hidden; box-shadow:0 24px 64px rgba(0,0,0,0.3);">
+
+      <!-- Eva message -->
+      <div style="padding:1.75rem 1.75rem 0;">
+        <div style="display:flex; align-items:flex-start; gap:0.875rem;">
+          <img src="/eva-face.png" alt="Eva™" style="width:38px; height:38px; border-radius:50%; object-fit:cover; flex-shrink:0; margin-top:2px;" />
+          <div style="background:#F7F2EB; border-radius:0 1rem 1rem 1rem; padding:1rem 1.125rem; flex:1;">
+            <p style="font-size:0.9375rem; color:#082438; line-height:1.75; margin:0;" set:html={evaMessage} />
+          </div>
+        </div>
+      </div>
+
+      <!-- Page-specific content -->
+      <div style="padding:1.25rem 1.75rem 1.75rem;">
+        <slot />
+      </div>
+
+    </div>
+
+    <!-- Disclaimer -->
+    <p style="text-align:center; margin-top:1.25rem; font-size:0.75rem; color:rgba(255,255,255,0.3); line-height:1.6;">
+      Eva™ provides educational guidance, not medical advice.<br>
+      <a href="/" style="color:rgba(255,255,255,0.35); text-decoration:none;">← Back to Neurosage Hub</a>
+    </p>
+
+  </div>
+
+</body>
+</html>

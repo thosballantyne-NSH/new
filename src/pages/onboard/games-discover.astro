@@ -1,0 +1,17 @@
+---
+import OnboardLayout from '../../layouts/OnboardLayout.astro';
+const evaMessage = `Surprise — the games are one of the most popular features in the Hub. They're built on 13 years of neurodevelopmental research and designed specifically for autistic children to support focus, regulation, and social processing through play.`;
+---
+<OnboardLayout evaMessage={evaMessage}>
+
+  <div style="background:#E4EFF6; border-radius:0.875rem; padding:0.875rem 1rem; margin-bottom:1rem;">
+    <p style="font-size:0.875rem; color:#082438; line-height:1.65; margin:0;">There are multiple games inside the Hub, each targeting a different area. You can preview what's available on our public games page before logging in.</p>
+  </div>
+
+  <a href="https://app.neurosagehub.com/login" style="display:flex; align-items:center; justify-content:center; gap:0.5rem; padding:0.9rem 1.5rem; background:#D8896A; color:white; border-radius:0.875rem; text-decoration:none; font-size:1rem; font-weight:700; margin-bottom:0.625rem;" onmouseover="this.style.background='#c07455'" onmouseout="this.style.background='#D8896A'">
+    Show Me the Games Inside the Hub →
+  </a>
+
+  <p style="text-align:center; margin:0.375rem 0 0;"><a href="/games" style="font-size:0.875rem; color:#2E6E8E; font-weight:600; text-decoration:none;">Preview the games first</a></p>
+
+</OnboardLayout>
